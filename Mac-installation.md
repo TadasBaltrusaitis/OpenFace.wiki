@@ -1,6 +1,12 @@
 *NOTE* I don't have a Mac to easily test and amend these instructions, but it has been tested through Travis Continuous Integration tool and a lot of people managed to get it working. If anyone wants to edit the wiki with better and more up to date Mac instructions please do!
 
-# Mac installation
+# Option A
+
+Follow the script [here](https://gitlab.com/Thom/fea_tool/-/blob/master/installer_scripts/macOS/openFace.sh)
+
+All credit goes to @ThomasJanssoone - https://github.com/TadasBaltrusaitis/OpenFace/issues/980
+
+# Option B
 
 ## Prerequisites
 
